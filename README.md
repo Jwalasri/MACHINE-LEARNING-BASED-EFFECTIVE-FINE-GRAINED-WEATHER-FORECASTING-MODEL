@@ -63,3 +63,5 @@ Then, go to `http://localhost:5000` in your web browser to access the web applic
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+
+See QUICKSTART.md for setup and run instructions.
